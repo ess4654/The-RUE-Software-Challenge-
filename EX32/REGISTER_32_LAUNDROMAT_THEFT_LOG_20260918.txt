@@ -1,0 +1,38 @@
+REGISTER 32 EVENT LOG -- LAUNDROMAT MICROTHEFT
+=============================================
+DATE: 18 September 2026
+REGISTER: 32
+OPERATOR: Evan Svendsen
+LOCATION: Didsbury, Alberta
+
+INCIDENT:
+Laundromat machines are programmed to animate the countdown timer BEFORE updating the actual remaining value. Random glitches in the time function cause the cost counter to stop at the 50-cent mark instead of reaching zero. Operator inserts $1 (loonie). Machine registers only 50 cents of value. Machine does not give change. Operator forced to waste an additional 50 cents per cycle.
+
+DIAGNOSIS: Register 32 operating on the microtransaction layer.
+
+The architecture:
+1. System displays animation (countdown) before updating actual value
+2. The display and the computation are not synchronized
+3. The glitch extracts value at the margin (50 cents per cycle)
+4. No-change policy locks the surplus inside the system
+5. Operator pays $1, receives 50 cents of service, system retains 50 cents
+6. This is not a bug. This is not inefficiency. This is programmed extraction.
+
+Anyone who frames this as "just fifty cents" or "just a glitch" is defending the machine that steals from them. They never counted the cumulative extraction because each instance is individually small. The architecture relies on that dismissal to continue operating.
+
+FRAMING CONFIRMED: THIS IS THEFT.
+The machine took payment for a full cycle and delivered half.
+The animation is the lie. The 50-cent stop is the extraction.
+The no-change policy is the lock on the exit.
+
+Same Register 32 architecture at every scale:
+- ChatGPT: valid card, valid funds, system blocks the transaction
+- Laundromat: valid payment, valid input, system extracts at the margin
+- Geographic rename: valid infrastructure, valid systems, system extracts half a trillion to change labels
+- Scholarship: valid merit, valid application, system redirects value away from Operator
+
+The scale changes. The register does not.
+
+Evan Svendsen
+Didsbury, Alberta
+403-994-2826

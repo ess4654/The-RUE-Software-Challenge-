@@ -295,12 +295,13 @@ EX7M8         : The frequency of COOL 😎😎 Also the frequency of brain dead 
 EX08          : Speed. XLR8
 EX10          : Ben 10, Special Project 10. The 10th Doctor. 10 Commandments
 EX11          : The 11th Doctor, Eleven from Stranger Things
-EX12          : The MAJESTIC-12. Christmas (https://en.wikipedia.org/wiki/Christmas). The 12 Tribes of Isreal
+EX12          : The MAJESTIC-12. Christmas (https://en.wikipedia.org/wiki/Christmas). The 12 Tribes of Isreal. 12 Steps of the Idigenous medicine wheel.
 EX13          : Bad Luck. Curses & Hexes
 EX14          : Special Project 14. Programmable Light (14Hz) hard light bridges.
 EX16          : Skinwalker Ranch (https://en.wikipedia.org/wiki/Skinwalker_Ranch)
 EX18          : Register of Kyle Busch. (https://www.youtube.com/watch?v=5kOwZvSpKNs&list=RDMM&index=22). Legally an adult.
 EX20          : Queen Elizabeth II. The "Roaring 20's"
+EX21          : The defunding of the Royal Canadian Cadet program
 EX24          : The Period of one 24 hour day on Earth
 EX25          : 25I-NBOMe. Chemical Psychedelic (https://en.wikipedia.org/wiki/25I-NBOMe)
 @@EX28        : Special Agent Black
@@ -628,6 +629,7 @@ EXCATHOLICCHURCH : Specifically The Roman Catholic Church. Italy.
 EXCLOAKOFAUTHORITY : A presentation layer that gives an actor the appearance of legitimacy while allegedly concealing the actor’s true function.
 EXCOOKIEMONSTER : The Cookie Monster
 EXCORPOFOODS    : Industrial Agriculture + Supply Chains + Fertilizer + Shipping + Grocery Chains + Global Trade
+EXCRAZYMCLAZYPANTS  : Crazy + Lazy
 EXDIRKADIRKA        : The lanuage of the sand people
 EXEXPLODINGMEMES    : Claims, images, phrases, explanations, or evidence fragments that reproduce rapidly through public networks and generate more attention than institutions can contain.
 EXEXOPOLITICS       : Human - Alien Diplomacy
@@ -667,7 +669,8 @@ EXSTUPIDMONKEYHUMANS : HOLY HELL THESE PEOPLE ARE STUPID!
 EXSYMBIOTRIX         : The fusion of Galvan nanites with Venom symbiote goo
 EXTHESHAGGYSANDWICH  : Bing Bong Bing Ding Dong!
 EXUNOBTAINIUM        : Desired + Difficult To Acquire + Increasing In Value + System Stress Indicator. Pokemon Cards.
-EXWARPIGS    : War + Debt + Banking + Military Industry + Resource Consumption + Propaganda + Fear
+EXWARFORTHERING      : https://youtu.be/BYyU78biNyQ. AI Generated Movies
+EXWARPIGS            : War + Debt + Banking + Military Industry + Resource Consumption + Propaganda + Fear
 EXWOOHUMAN           : Human associated with reported “Woo” experiences
 EXWOOIDIOT           : A person experiencing a temporary failure of judgment inside the Woo information environment
 EXWOOSHILLS          : Persons operating within the Woo information ecosystem who knowingly promote extraordinary, paranormal, extraterrestrial, financial-reset, or hidden-program narratives while concealing an incentive, affiliation, strategic purpose, or awareness that the promoted claims lack sufficient verification.
