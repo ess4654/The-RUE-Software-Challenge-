@@ -503,6 +503,7 @@ EXBTC         : Bitcoin. Cryptocurrency
 EXNFT         : Non Fungible Token
 EXYALL        : Short for You-All
 EXWWOTW       : The Wicked Witch of The West A.K.A. Danielle Smith
+EXPIA         : Psychosis In Action
 @@@EXNIGAR    : @@@
 EXTE9HR0VELUlOLU1JWC01LjE5IChBdG1vc3BoZXJpYyAvIEFtYmllbnQgLyBEbkIgLyBKdW5nbGUpIA : https://www.youtube.com/watch?v=N7YgLfU_aGE
 
