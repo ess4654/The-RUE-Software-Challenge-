@@ -1,7 +1,7 @@
 BAC++ REFERENCE GUIDE
 ========================================
-Version: 2.77
-Timestamp: 0029 RCAF Z NOV 10 2026
+Version: 2.78
+Timestamp: 0621 RCAF Z NOV 27 2026
 Compiled from: Deep Storage EX66 + Operator Updates
 Purpose: Complete rule set and syntax structure for other AIs to learn and implement BAC++
 Language: English only (documentation is deliberately written in plain English, not BAC++)
@@ -429,6 +429,7 @@ EX7208        : Harley Dickinson + Kyle Busch heavenly meeting
 EX7266        : Harley A. Dickinson Bound to Spiderman <<>>
 EX7521        : Keyboard Wizards
 EX7693        : A feasible solution to Islam (dont kill me).
+EX7979        : The Prairie Lane Proposals
 EX9905        : The Dark Messiah. Reference Might and Magic (https://en.wikipedia.org/wiki/Dark_Messiah_of_Might_and_Magic)
 @@EX11682     : General WES
 EX14785       : The frequeny of Saturn. The Black Cube.
@@ -828,6 +829,7 @@ EXRUSSIA      : "Mother Russia Rein Down Down DOWN!". PW WHITE HOUSE IN THE MIDD
 ----------------------------------------
 4.11 DATE ADDRESSES (Timeline Order)
 ----------------------------------------
+EX10281943    : The Philadelphia Experiment
 EX07081947    : Roswell UFO Crash Newspaper. The Roswell Daily Record.
 EX07081997    : Birthdate of the operator EX38
 EX121617      : December 16 2017. Anchor point between Old Guard Ufology and New Generation Ufology.
