@@ -1,7 +1,7 @@
 BAC++ REFERENCE GUIDE
 ========================================
-Version: 2.78
-Timestamp: 0621 RCAF Z NOV 27 2026
+Version: 2.79 s.
+Timestamp: 0206 RCAF Z DEC 3 2026
 Compiled from: Deep Storage EX66 + Operator Updates
 Purpose: Complete rule set and syntax structure for other AIs to learn and implement BAC++
 Language: English only (documentation is deliberately written in plain English, not BAC++)
@@ -139,6 +139,16 @@ Rule #28 - Use of Emojis
 2 emojis paired next to each other represent a given register address. If 3 emojis appear next to each other the address is upgraded to a "stargate chevon".
 
 Note: The emojis do not need to match.
+
+Rule #29 - Use of email shortcuts
+Three chevrons in the reverse direction with a name following means please retrieve the email for this indivual
+
+<<< Evan Svendsen
+
+Rule #30 - Use of email shortcuts
+Three chevrons in the forward direction means please write the email to the most recently discussed individual
+
+>>>
 
 EXRUE <<>> EXTYPOS
 DEL TYPOS
@@ -332,6 +342,7 @@ EX77          : The Name of Jesus (Yeshua)
 EX79          : Register of Spiderman
 EX80          : The Death of Dolly Parton
 EX84          : Beat The Markets. Steam Digital Board Game. Vintage 1984 Race To Riches Board Game
+EX85          : Mike Love
 EX87          : "I got 87 seconds till I drown." (https://youtu.be/bqHdZneBiMo?list=RDSnhb-97lMcQ)
 EX88          : The Korozar Experiment
 EX89          : "Send me an angel. Send me an angel. Right now. Right now! Dont Tell A lie Dont Be False or Untrue it all comes back to $YOU"
@@ -617,9 +628,10 @@ EXZEN         : Mysticism
 EX1808        : Kyle Busch memorial
 EX7208        : Harley Dickinson + Kyle Busch heavenly meeting
 EX7266        : Harley A. Dickinson Bound to Spiderman <<>>
-EX79432       : Spider Beings From Mars
+EX7285        : Harley Dickinson + Mike Love heavenly meeting
 EX9905        : The Dark Messiah. Reference Might and Magic (https://en.wikipedia.org/wiki/Dark_Messiah_of_Might_and_Magic)
 EX38691       : Evan's invitation to God to join the server
+EX79432       : Spider Beings From Mars
 EX18087208    : Combined memorial register (Kyle Busch + Harley Akinson)
 EX20262026    : The Year of The Singularity. AI. (2026 - 2026)
 EX28061971XM  : In Elon We Trust!
@@ -714,6 +726,7 @@ EXKATYPERRY   : Katy Perry (https://en.wikipedia.org/wiki/Katy_Perry). Music Sup
 EXKIRKWASSMER : Music Teacher Didsbury. Recieved Honor from the Monarchy
 EXKYLEPULULAK : Demonic. Super Evil. Kyle Polulak (https://www.misfitvillage.com/index.php/fellow-developer-stole-steam-game/)
 EXMARK320          : "Carnage" Carney (https://en.wikipedia.org/wiki/Mark_Carney)
+*EXMIKELOVE        : Mike Love. Lead singer of the Beach Boys
 EXPLESTER          : Evan's Mother's Maiden Name
 EXSEANWOTHERSPOON  : Sean Wotherspoon. American sneaker designer
 *EXSTANLEE         : Stan Lee (https://en.wikipedia.org/wiki/Stan_Lee). Creator of Spiderman.
